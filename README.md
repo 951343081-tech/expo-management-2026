@@ -1,1 +1,0 @@
-# expo-management-2026
